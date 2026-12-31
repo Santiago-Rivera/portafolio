@@ -255,7 +255,10 @@
         let scrollTicking = false;
         function updateScrollEffects() {
             navbar.classList.toggle('is-scrolled', window.scrollY > 20);
-            if (heroVisual) heroVisual.style.setProperty('--parallax-y', Math.min(window.scrollY * 0.09, 58) + 'px');
+            if (heroVisual) {
+                const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                heroVisual.style.setProperty('--parallax-y', reduceMotion ? '0px' : Math.min(window.scrollY * 0.09, 58) + 'px');
+            }
             const scrollable = document.documentElement.scrollHeight - window.innerHeight;
             const progress = scrollable > 0 ? window.scrollY / scrollable : 0;
             progressBar.style.transform = 'scaleX(' + Math.min(1, Math.max(0, progress)) + ')';
