@@ -3,305 +3,299 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Santiago Rivera - Portafolio</title>
+    <meta name="theme-color" content="#0b0c0f">
+    <meta name="description" content="Portafolio de Santiago Rivera, desarrollador Full Stack en Ecuador. Conoce mis habilidades y escríbeme para conversar sobre tu próximo proyecto.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Santiago Rivera — Desarrollador Full Stack">
+    <meta property="og:description" content="Creo soluciones digitales innovadoras y experiencias web modernas.">
+    <title>Santiago Rivera — Desarrollador Full Stack</title>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link rel="stylesheet" href="./styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <!-- EmailJS SDK -->
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 </head>
 <body>
-    <!-- Navbar -->
-    <nav class="navbar">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <nav class="navbar" aria-label="Navegación principal">
         <div class="nav-container">
-            <a href="#" class="logo">
-                <img src="./img/assets/logo-sr.jpg" alt="SR Logo">
+            <a href="#inicio" class="logo" aria-label="Santiago Rivera, inicio">
+                <span class="logo-mark" aria-hidden="true">SR</span>
+                <span class="logo-name">Santiago<br><strong>Rivera</strong></span>
             </a>
-            <ul class="nav-links">
-                <li><a href="#inicio">Inicio</a></li>
+            <ul class="nav-links" id="nav-links">
                 <li><a href="#sobre-mi">Sobre mí</a></li>
                 <li><a href="#habilidades">Habilidades</a></li>
                 <li><a href="#proyectos">Proyectos</a></li>
                 <li><a href="#contacto">Contacto</a></li>
             </ul>
-            <div class="menu-toggle">
-                <i class="fas fa-bars"></i>
-            </div>
+            <a class="nav-cta" href="#contacto">Hablemos <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+            <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-controls="nav-links" aria-expanded="false">
+                <span></span><span></span><span class="sr-only">Menú</span>
+            </button>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section id="inicio" class="hero">
-        <div class="hero-content">
-            <div class="hero-text">
-                <p class="greeting">Hola, soy</p>
-                <h1 class="name">Santiago Rivera</h1>
-                <p class="title">Desarrollador Full Stack | Apasionado por la tecnología</p>
-                <div class="hero-buttons">
-                    <a href="#contacto" class="btn btn-primary">Contáctame</a>
-                    <a href="#proyectos" class="btn btn-secondary">Ver Proyectos</a>
-                </div>
-            </div>
-            <div class="hero-image">
-                <img src="./img/assets/foto-perfil.png" alt="Santiago Rivera">
-            </div>
-        </div>
-        <div class="logo-watermark">
-            <img src="./img/assets/logo-sr.jpg" alt="Logo SR">
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="sobre-mi" class="about">
-        <div class="section-container">
-            <h2 class="section-title">Sobre Mí</h2>
-            <div class="about-content">
-                <div class="about-info">
-                    <div class="info-item">
-                        <i class="fas fa-user"></i>
-                        <div>
-                            <span class="label">Nombre</span>
-                            <span class="value">Santiago Rivera</span>
-                        </div>
+    <main id="contenido">
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <div class="hero-text reveal">
+                    <p class="hero-kicker">Desarrollador Full Stack · Ecuador</p>
+                    <h1>Hola, soy <span>Santiago Rivera.</span></h1>
+                    <p class="hero-description">Me apasiona transformar ideas en soluciones digitales claras, útiles y hechas para las personas.</p>
+                    <div class="hero-buttons">
+                        <a class="btn btn-primary" href="#proyectos">Explorar mi trabajo <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                        <a class="btn btn-secondary" href="#contacto">Hablemos <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
                     </div>
-                    <div class="info-item">
-                        <i class="fas fa-phone"></i>
-                        <div>
-                            <span class="label">Teléfono</span>
-                            <span class="value">+593 995 303 033</span>
-                        </div>
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <span class="label">Email</span>
-                            <span class="value">santiagodeveloperfullstack@outlook.com</span>
-                        </div>
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <div>
-                            <span class="label">Ubicación</span>
-                            <span class="value">Ecuador</span>
-                        </div>
+                    <div class="hero-footnote">
+                        <span><i class="fas fa-location-dot" aria-hidden="true"></i> Ecuador</span>
+                        <a href="mailto:santiagodeveloperfullstack@outlook.com"><i class="far fa-envelope" aria-hidden="true"></i> Disponible por email</a>
                     </div>
                 </div>
-                <div class="about-text">
-                    <p>Soy un desarrollador Full Stack apasionado por crear soluciones tecnológicas innovadoras.
-                    Me especializo en el desarrollo de aplicaciones web modernas y escalables,
-                    siempre buscando aprender nuevas tecnologías y mejorar mis habilidades.</p>
+
+                <div class="hero-visual reveal" style="--reveal-delay: 160ms">
+                    <div class="hero-glow" aria-hidden="true"></div>
+                    <div class="portrait-frame">
+                        <img src="./img/assets/foto-perfil.png" alt="Retrato de Santiago Rivera" fetchpriority="high">
+                    </div>
+                    <div class="portrait-caption"><span class="caption-dot" aria-hidden="true"></span> Tecnología con propósito</div>
                 </div>
             </div>
-        </div>
-    </section>
+            <a class="hero-scroll" href="#sobre-mi"><span>Desliza para descubrir</span><i class="fas fa-arrow-down" aria-hidden="true"></i></a>
+        </section>
 
-    <!-- Skills Section -->
-    <section id="habilidades" class="skills">
-        <div class="section-container">
-            <h2 class="section-title">Habilidades</h2>
+        <section id="sobre-mi" class="about">
+            <div class="section-container">
+                <p class="section-kicker reveal">01 / Sobre mí</p>
+                <div class="about-grid">
+                    <h2 class="section-title reveal">Diseño con intención.<br><span>Desarrollo con propósito.</span></h2>
+                    <div class="about-copy reveal" style="--reveal-delay: 120ms">
+                        <p>Soy Santiago Rivera, desarrollador Full Stack de Ecuador. Me apasiona crear soluciones tecnológicas innovadoras y aplicaciones web modernas.</p>
+                        <p>Disfruto aprender nuevas tecnologías, resolver problemas y cuidar cada detalle para que una idea se convierta en una experiencia útil y escalable.</p>
+                        <a class="text-link" href="#habilidades">Conoce mis habilidades <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <div class="about-highlights">
+                    <article class="highlight-card reveal" style="--reveal-delay: 0ms">
+                        <span class="highlight-number">01</span>
+                        <h3>Experiencias web</h3>
+                        <p>Interfaces actuales y adaptables a cada pantalla.</p>
+                    </article>
+                    <article class="highlight-card reveal" style="--reveal-delay: 100ms">
+                        <span class="highlight-number">02</span>
+                        <h3>Desarrollo Full Stack</h3>
+                        <p>De la interfaz a la lógica que la hace funcionar.</p>
+                    </article>
+                    <article class="highlight-card reveal" style="--reveal-delay: 200ms">
+                        <span class="highlight-number">03</span>
+                        <h3>Aprendizaje continuo</h3>
+                        <p>Curiosidad y mejora constante en cada proyecto.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-            <div class="skills-category">
-                <h3>Usando Ahora</h3>
+        <section id="habilidades" class="skills">
+            <div class="section-container">
+                <p class="section-kicker reveal">02 / Lo que uso</p>
+                <h2 class="section-title reveal">Herramientas para<br><span>hacer que suceda.</span></h2>
+                <p class="section-intro reveal" style="--reveal-delay: 100ms">Tecnologías que utilizo hoy y otras que sigo explorando para ampliar lo que puedo construir.</p>
+
                 <div class="skills-grid">
-                    <div class="skill-item">
-                        <i class="fab fa-html5"></i>
-                        <span>HTML5</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fab fa-css3-alt"></i>
-                        <span>CSS3</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fab fa-js"></i>
-                        <span>JavaScript</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fab fa-react"></i>
-                        <span>React</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fab fa-node-js"></i>
-                        <span>Node.js</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fab fa-git-alt"></i>
-                        <span>Git</span>
-                    </div>
+                    <article class="skill-card reveal" style="--reveal-delay: 0ms">
+                        <div class="skill-card-top"><h3>Desarrollo web</h3><i class="fas fa-code" aria-hidden="true"></i></div>
+                        <ul class="skill-list">
+                            <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React</li>
+                        </ul>
+                    </article>
+                    <article class="skill-card reveal" style="--reveal-delay: 100ms">
+                        <div class="skill-card-top"><h3>Backend &amp; flujo de trabajo</h3><i class="fas fa-layer-group" aria-hidden="true"></i></div>
+                        <ul class="skill-list">
+                            <li>Node.js</li><li>Git</li><li>Trabajo en equipo</li><li>Metodologías ágiles</li>
+                        </ul>
+                    </article>
+                    <article class="skill-card reveal" style="--reveal-delay: 200ms">
+                        <div class="skill-card-top"><h3>En exploración</h3><i class="fas fa-compass" aria-hidden="true"></i></div>
+                        <ul class="skill-list">
+                            <li>Python</li><li>Docker</li><li>MongoDB</li><li>AWS</li>
+                        </ul>
+                    </article>
+                </div>
+                <div class="soft-skills reveal" style="--reveal-delay: 180ms" aria-label="Habilidades profesionales">
+                    <span>Comunicación</span>
+                    <span>Resolución de problemas</span>
+                    <span>Aprendizaje rápido</span>
                 </div>
             </div>
+        </section>
 
-            <div class="skills-category">
-                <h3>Aprendiendo</h3>
-                <div class="skills-grid">
-                    <div class="skill-item">
-                        <i class="fab fa-python"></i>
-                        <span>Python</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fab fa-docker"></i>
-                        <span>Docker</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fas fa-database"></i>
-                        <span>MongoDB</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fab fa-aws"></i>
-                        <span>AWS</span>
-                    </div>
+        <section id="proyectos" class="portfolio">
+            <div class="section-container">
+                <p class="section-kicker reveal">03 / Proyectos</p>
+                <h2 class="section-title reveal">Ideas convertidas<br><span>en experiencias.</span></h2>
+                <p class="section-intro reveal" style="--reveal-delay: 100ms">Un vistazo al trabajo que estoy construyendo. Puedes explorar el código y conocer más en GitHub.</p>
+
+                <div class="project-layout">
+                    <article class="project-card reveal" style="--reveal-delay: 0ms">
+                        <div class="project-visual" aria-hidden="true">
+                            <div class="browser-window">
+                                <div class="browser-bar"><span></span><span></span><span></span><div class="browser-address"></div></div>
+                                <div class="browser-content">
+                                    <div class="browser-copy">
+                                        <span class="browser-kicker">Desarrollador Full Stack</span>
+                                        <span class="browser-heading">Hola, soy Santiago Rivera.</span>
+                                        <span class="browser-line"></span>
+                                        <span class="browser-line short"></span>
+                                        <span class="browser-button"></span>
+                                    </div>
+                                    <div class="browser-art"><span class="browser-orb"></span></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-copy">
+                            <div class="project-topline"><span class="project-index">Proyecto 01</span><span>·</span><span>Proyecto personal</span></div>
+                            <h3>Portafolio personal</h3>
+                            <p>Un espacio para presentar mi perfil, habilidades y forma de trabajar, con una experiencia adaptable y enfocada en el contacto.</p>
+                            <ul class="project-tech" aria-label="Tecnologías del proyecto">
+                                <li>HTML</li><li>CSS</li><li>JavaScript</li><li>EmailJS</li>
+                            </ul>
+                            <a class="project-link" href="https://github.com/Santiago-Rivera/portafolio" target="_blank" rel="noopener noreferrer">Ver código en GitHub <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </div>
+                    </article>
+
+                    <aside class="project-note reveal" style="--reveal-delay: 130ms">
+                        <span class="github-mark"><i class="fab fa-github" aria-hidden="true"></i></span>
+                        <div>
+                            <h3>Más proyectos y código</h3>
+                            <p>Explora mis repositorios y sigue lo que voy creando.</p>
+                            <a class="text-link" href="https://github.com/Santiago-Rivera?tab=repositories" target="_blank" rel="noopener noreferrer">Visitar mi GitHub <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                        </div>
+                    </aside>
                 </div>
             </div>
+        </section>
 
-            <div class="skills-category">
-                <h3>Otras Habilidades</h3>
-                <div class="other-skills">
-                    <span class="skill-tag">Trabajo en equipo</span>
-                    <span class="skill-tag">Comunicación</span>
-                    <span class="skill-tag">Resolución de problemas</span>
-                    <span class="skill-tag">Aprendizaje rápido</span>
-                    <span class="skill-tag">Metodologías ágiles</span>
+        <section id="contacto" class="contact">
+            <div class="section-container">
+                <div class="contact-card reveal">
+                    <div class="contact-copy">
+                        <p class="section-kicker">04 / Contacto</p>
+                        <h2>Hagamos algo<br><span>extraordinario.</span></h2>
+                        <p>¿Tienes una idea o un proyecto en mente? Cuéntame y conversemos.</p>
+                        <div class="contact-details">
+                            <a class="contact-detail" href="mailto:santiagodeveloperfullstack@outlook.com"><i class="far fa-envelope" aria-hidden="true"></i> santiagodeveloperfullstack@outlook.com</a>
+                            <a class="contact-detail" href="tel:+593995303033"><i class="fas fa-phone" aria-hidden="true"></i> +593 995 303 033</a>
+                            <span class="contact-detail"><i class="fas fa-location-dot" aria-hidden="true"></i> Ecuador</span>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Tu nombre</label>
+                            <input type="text" id="name" name="from_name" autocomplete="name" placeholder="¿Cómo te llamas?" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Tu correo</label>
+                            <input type="email" id="email" name="from_email" autocomplete="email" placeholder="nombre@correo.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Cuéntame sobre tu idea</label>
+                            <textarea id="message" name="message" rows="4" placeholder="¿En qué te gustaría trabajar?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-blue" id="submit-btn">Enviar mensaje <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                        <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+                    </form>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- Portfolio Section -->
-    <section id="proyectos" class="portfolio">
-        <div class="section-container">
-            <h2 class="section-title">Proyectos</h2>
-            <div class="portfolio-grid">
-                <div class="portfolio-item">
-                    <div class="portfolio-overlay">
-                        <h3>Proyecto 1</h3>
-                        <p>Descripción del proyecto</p>
-                        <a href="#" class="btn btn-small">Ver más</a>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <div class="portfolio-overlay">
-                        <h3>Proyecto 2</h3>
-                        <p>Descripción del proyecto</p>
-                        <a href="#" class="btn btn-small">Ver más</a>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <div class="portfolio-overlay">
-                        <h3>Proyecto 3</h3>
-                        <p>Descripción del proyecto</p>
-                        <a href="#" class="btn btn-small">Ver más</a>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <div class="portfolio-overlay">
-                        <h3>Proyecto 4</h3>
-                        <p>Descripción del proyecto</p>
-                        <a href="#" class="btn btn-small">Ver más</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contacto" class="contact">
-        <div class="section-container">
-            <h2 class="section-title">Contacto</h2>
-            <p class="contact-text">¿Tienes un proyecto en mente? ¡Hablemos!</p>
-            <form class="contact-form" id="contact-form">
-                <div class="form-group">
-                    <label for="name" class="sr-only">Nombre</label>
-                    <input type="text" id="name" name="from_name" placeholder="Nombre" required>
-                </div>
-                <div class="form-group">
-                    <label for="email" class="sr-only">Email</label>
-                    <input type="email" id="email" name="from_email" placeholder="Email" required>
-                </div>
-                <div class="form-group">
-                    <label for="message" class="sr-only">Mensaje</label>
-                    <textarea id="message" name="message" placeholder="Mensaje" rows="5" required></textarea>
-                </div>
-                <button type="submit" class="btn btn-primary" id="submit-btn">Enviar Mensaje</button>
-            </form>
-            <div id="form-status" class="form-status"></div>
-        </div>
-    </section>
-    <!-- Footer -->
     <footer class="footer">
         <div class="footer-content">
-            <p class="footer-text">Sígueme</p>
-            <div class="social-links">
-                <a href="https://github.com/Santiago-Rivera" target="_blank" rel="noopener" title="GitHub">
-                    <i class="fab fa-github" aria-hidden="true"></i>
-                    <span class="sr-only">GitHub</span>
-                </a>
-                <a href="https://www.linkedin.com/in/santiago-rivera-rivera" target="_blank" rel="noopener" title="LinkedIn">
-                    <i class="fab fa-linkedin" aria-hidden="true"></i>
-                    <span class="sr-only">LinkedIn</span>
-                </a>
-                <a href="mailto:santiagodeveloperfullstack@outlook.com" title="Enviar email">
-                    <i class="fas fa-envelope"></i>
-                </a>
+            <p class="footer-brand">Santiago Rivera <span>· Desarrollador Full Stack</span></p>
+            <div class="social-links" aria-label="Redes sociales">
+                <a href="https://github.com/Santiago-Rivera" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+                <a href="https://www.linkedin.com/in/santiago-rivera-rivera" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                <a href="mailto:santiagodeveloperfullstack@outlook.com" title="Correo" aria-label="Correo electrónico"><i class="far fa-envelope" aria-hidden="true"></i></a>
             </div>
-            <p class="copyright">2025-2026 &copy; Santiago Rivera. Todos los derechos reservados.</p>
+            <p class="copyright">© <span id="current-year">2026</span> Santiago Rivera</p>
         </div>
     </footer>
 
     <script>
-        // Menú móvil toggle
         const menuToggle = document.querySelector('.menu-toggle');
         const navLinks = document.querySelector('.nav-links');
-        const menuIcon = menuToggle.querySelector('i');
+        const navbar = document.querySelector('.navbar');
+
+        function closeMenu() {
+            navLinks.classList.remove('active');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'Abrir menú');
+        }
 
         menuToggle.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-            // Cambiar ícono entre hamburguesa y X
-            if (navLinks.classList.contains('active')) {
-                menuIcon.classList.remove('fa-bars');
-                menuIcon.classList.add('fa-times');
-            } else {
-                menuIcon.classList.remove('fa-times');
-                menuIcon.classList.add('fa-bars');
+            const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+            menuToggle.setAttribute('aria-expanded', String(!isOpen));
+            menuToggle.setAttribute('aria-label', isOpen ? 'Abrir menú' : 'Cerrar menú');
+            navLinks.classList.toggle('active', !isOpen);
+        });
+
+        navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+        document.addEventListener('click', event => {
+            if (!navbar.contains(event.target)) closeMenu();
+        });
+        document.addEventListener('keydown', event => {
+            if (event.key === 'Escape') closeMenu();
+        });
+
+        const progressBar = document.getElementById('scroll-progress');
+        let scrollTicking = false;
+        function updateScrollEffects() {
+            navbar.classList.toggle('is-scrolled', window.scrollY > 20);
+            const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+            const progress = scrollable > 0 ? window.scrollY / scrollable : 0;
+            progressBar.style.transform = 'scaleX(' + Math.min(1, Math.max(0, progress)) + ')';
+            scrollTicking = false;
+        }
+        window.addEventListener('scroll', () => {
+            if (!scrollTicking) {
+                window.requestAnimationFrame(updateScrollEffects);
+                scrollTicking = true;
             }
-        });
+        }, { passive: true });
+        updateScrollEffects();
 
-        // Cerrar menú al hacer clic en un enlace
-        document.querySelectorAll('.nav-links a').forEach(link => {
-            link.addEventListener('click', () => {
-                navLinks.classList.remove('active');
-                menuIcon.classList.remove('fa-times');
-                menuIcon.classList.add('fa-bars');
-            });
-        });
+        const revealItems = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            document.documentElement.classList.add('motion-ready');
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.14, rootMargin: '0px 0px -5% 0px' });
+            revealItems.forEach(item => revealObserver.observe(item));
+        } else {
+            revealItems.forEach(item => item.classList.add('is-visible'));
+        }
 
-        // Cerrar menú al hacer clic fuera
-        document.addEventListener('click', (e) => {
-            if (!menuToggle.contains(e.target) && !navLinks.contains(e.target)) {
-                navLinks.classList.remove('active');
-                menuIcon.classList.remove('fa-times');
-                menuIcon.classList.add('fa-bars');
-            }
-        });
+        document.getElementById('current-year').textContent = new Date().getFullYear();
 
-        // ============================================
-        // EmailJS - Configuración y envío de formulario
-        // ============================================
-
-        // Inicializar EmailJS con tu Public Key
-        // IMPORTANTE: Debes reemplazar 'TU_PUBLIC_KEY' con tu clave pública de EmailJS
-        emailjs.init('z02VOE5ShRTRdf0-7');
-
+        if (window.emailjs) {
+            emailjs.init('z02VOE5ShRTRdf0-7');
+        }
         const contactForm = document.getElementById('contact-form');
         const submitBtn = document.getElementById('submit-btn');
         const formStatus = document.getElementById('form-status');
 
-        contactForm.addEventListener('submit', function(e) {
-            e.preventDefault();
-
-            // Cambiar estado del botón mientras se envía
+        contactForm.addEventListener('submit', event => {
+            event.preventDefault();
             submitBtn.disabled = true;
-            submitBtn.textContent = 'Enviando...';
+            submitBtn.innerHTML = 'Enviando… <i class="fas fa-spinner fa-spin" aria-hidden="true"></i>';
 
-            // Parámetros del email
             const templateParams = {
                 from_name: document.getElementById('name').value,
                 from_email: document.getElementById('email').value,
@@ -309,26 +303,24 @@
                 to_email: 'santiagodeveloperfullstack@outlook.com'
             };
 
-            // Enviar email usando EmailJS
-            // IMPORTANTE: Reemplaza 'TU_SERVICE_ID' y 'TU_TEMPLATE_ID' con tus IDs de EmailJS
-            emailjs.send('service_hmy8sgj', 'template_ww14wjk', templateParams)
-                .then(function(response) {
-                    console.log('SUCCESS!', response.status, response.text);
-                    formStatus.innerHTML = '<p class="success-message"><i class="fas fa-check-circle"></i> ¡Mensaje enviado correctamente! Te responderé pronto.</p>';
-                    contactForm.reset();
-                    submitBtn.disabled = false;
-                    submitBtn.textContent = 'Enviar Mensaje';
+            if (!window.emailjs) {
+                formStatus.innerHTML = '<p class="error-message">No se pudo cargar el servicio de correo. Escríbeme directamente por email.</p>';
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = 'Enviar mensaje <i class="fas fa-arrow-right" aria-hidden="true"></i>';
+                return;
+            }
 
-                    // Ocultar mensaje después de 5 segundos
-                    setTimeout(() => {
-                        formStatus.innerHTML = '';
-                    }, 5000);
+            emailjs.send('service_hmy8sgj', 'template_ww14wjk', templateParams)
+                .then(() => {
+                    formStatus.innerHTML = '<p class="success-message">¡Mensaje enviado! Te responderé pronto.</p>';
+                    contactForm.reset();
                 })
-                .catch(function(error) {
-                    console.log('FAILED...', error);
-                    formStatus.innerHTML = '<p class="error-message"><i class="fas fa-exclamation-circle"></i> Error al enviar el mensaje. Por favor, intenta de nuevo.</p>';
+                .catch(() => {
+                    formStatus.innerHTML = '<p class="error-message">No se pudo enviar el mensaje. Intenta de nuevo o escríbeme directamente.</p>';
+                })
+                .finally(() => {
                     submitBtn.disabled = false;
-                    submitBtn.textContent = 'Enviar Mensaje';
+                    submitBtn.innerHTML = 'Enviar mensaje <i class="fas fa-arrow-right" aria-hidden="true"></i>';
                 });
         });
     </script>
